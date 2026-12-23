@@ -1,3 +1,5 @@
+- **[Kurio](https://github.com/MatheusDiamantino/kurio-nft-marketplace)** · [ver no ar](https://kurio-nft-marketplace-dun.vercel.app): marketplace em React e TypeScript, com atualizações em tempo real e testes em Playwright
+- **[Versalo](https://github.com/MatheusDiamantino/versalo)** · [ver no ar](https://matheusdiamantino.github.io/versalo/): landing page interativa em 3D para um produto fictício, com Three.js e GSAP
 <img src="assets/banner.svg" width="100%" alt="Matheus Diamantino, Full-Stack Developer, React, TypeScript e PHP" />
 
 <p>
@@ -20,6 +22,8 @@ Site, painel e API de uma igreja. Cena 3D guiada pela rolagem, páginas pré-ger
 
 ### Outros projetos
 
+- **[Kurio](https://github.com/MatheusDiamantino/kurio-nft-marketplace)** · [ver no ar](https://kurio-nft-marketplace-dun.vercel.app): marketplace em React e TypeScript, com atualizações em tempo real e testes em Playwright
+- **[Versalo](https://github.com/MatheusDiamantino/versalo)** · [ver no ar](https://matheusdiamantino.github.io/versalo/): landing page interativa em 3D para um produto fictício, com Three.js e GSAP
 - **[Tournament Leaderboard](https://github.com/MatheusDiamantino/tournament-leaderboard)**: ranking de torneios com metas de jackpot, feito para a UX Group
 - **[Spooky Rewards](https://github.com/MatheusDiamantino/spooky-rewards-widget)** e **[Realsday Christmas](https://github.com/MatheusDiamantino/realsday-christmas-smartico)**: campanhas de gamificação com missões, níveis e torneios
 - **[TalentFlow](https://github.com/MatheusDiamantino/TalentFlow)**: sistema de RH em Laravel com perfis de acesso e convite por e-mail
